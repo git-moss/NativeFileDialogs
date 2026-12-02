@@ -58,7 +58,7 @@ public class NativeLinuxFileDialogs extends AbstractNativeFileDialogs
     @Override
     public File selectFolder (final String title) throws IOException
     {
-        return this.selectFile (true, false, title, new FileFilter [0]);
+        return this.selectFile (true, false, title);
     }
 
 
